@@ -1,5 +1,5 @@
 
-const APP_VERSION = "2.0.0";
+const APP_VERSION = "2.0.1";
 const CACHE_NAME = `prokimyogar-${APP_VERSION}`;
 
 const ASSETS_TO_CACHE = [
